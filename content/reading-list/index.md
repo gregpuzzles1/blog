@@ -22,7 +22,8 @@ Welcome to Greg's reading list. These are some of the books that I have enjoyed 
       <p><strong>Author:</strong> Harper Lee</p>
       <p><strong>Published:</strong> 1960</p>
       <p><strong>Genre:</strong> Southern Gothic coming-of-age novel</p>
-      <p><strong>✅:</strong> Currently reading</p>
+      <p><strong>✅:</strong> Fall 2026</p>
+      <p><strong>Rating:</strong> ⭐⭐⭐⭐⭐</p>
     </div>
   </article>
 
