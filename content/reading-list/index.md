@@ -250,7 +250,7 @@ Welcome to Greg's reading list. These are some of the books that I have enjoyed 
       <p><strong>Author:</strong> John Bunyan</p>
       <p><strong>Published:</strong> 1678</p>
       <p><strong>Genre:</strong> Christian Allegory</p>
-      <p><strong>✅:</strong> Winter 2023</p>
+      <p><strong>✅:</strong> Winter 2024</p>
       <p><strong>Rating:</strong> ⭐⭐⭐⭐⭐</p>
     </div>
   </article>
