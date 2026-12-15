@@ -16,6 +16,17 @@ Welcome to Greg's reading list. These are some of the books that I have enjoyed 
 <div class="rl2-breakout">
 <div class="rl2-grid">
   <article class="rl2-card">
+    <img src="/images/books/30_TheGoodEarth.jpg" alt="Cover of The Good Earth" loading="lazy">
+    <div class="rl2-meta">
+      <h3>The Good Earth</h3>
+      <p><strong>Author:</strong> Pearl S. Buck</p>
+      <p><strong>Published:</strong> 1931</p>
+      <p><strong>Genre:</strong> Historical Fiction</p>
+      <p><strong>✅:</strong> Currently reading</p>
+    </div>
+  </article>
+
+  <article class="rl2-card">
     <img src="/images/books/29_ToKillAMockingbird.jpg" alt="Cover of To Kill a Mockingbird" loading="lazy">
     <div class="rl2-meta">
       <h3>To Kill a Mockingbird</h3>
