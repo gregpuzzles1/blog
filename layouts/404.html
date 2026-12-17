@@ -1,0 +1,33 @@
+{{ define "main" }}
+  <section class="mx-auto max-w-3xl py-12 text-center md:py-20" aria-labelledby="not-found-title">
+    <p class="mb-4 text-xl font-bold uppercase tracking-widest text-primary-600 dark:text-primary-400 md:text-2xl">
+      Trail detour
+    </p>
+    <h1 id="not-found-title" class="mb-8 font-black leading-none tracking-tight">
+      <span class="block text-8xl sm:text-9xl md:text-[10rem]">404</span>
+      <span class="mt-4 block text-4xl sm:text-5xl md:text-7xl">Page not found</span>
+    </h1>
+    <div class="prose mx-auto text-lg dark:prose-invert md:text-xl">
+      <p>
+        The page you're looking for wandered off the trail. We checked behind the rocks,
+        but all we found was a very confident squirrel.
+      </p>
+      <p>
+        Our map says 404, which is definitely not a trail marker. Check the address,
+        or head back to base camp before the squirrel claims your spot.
+      </p>
+    </div>
+    <nav class="mt-8 flex flex-wrap justify-center gap-4" aria-label="404 page navigation">
+      <a
+        class="rounded-md bg-primary-600 px-5 py-3 font-semibold text-white hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-400"
+        href="/">
+        Back to base camp
+      </a>
+      <a
+        class="rounded-md border border-neutral-300 px-5 py-3 font-semibold hover:border-primary-500 hover:text-primary-600 dark:border-neutral-600 dark:hover:border-primary-400 dark:hover:text-primary-400"
+        href="/older-posts/">
+        Explore the trail notes
+      </a>
+    </nav>
+  </section>
+{{ end }}
